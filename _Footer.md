@@ -1,1 +1,0 @@
-[Thanks](https://github.com/Jalal117/hello-world/wiki/Transe)
