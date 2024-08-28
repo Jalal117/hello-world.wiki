@@ -1,3 +1,4 @@
-*[[Home]]
-*[[transe]]
- *[[transe#to-trans]]
+## The slider
+* [[Home]]
+* [[transe]]
+ * [[transe#to-trans]]
